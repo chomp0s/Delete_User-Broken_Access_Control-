@@ -13,7 +13,7 @@ This repository contains the results of a security assessment focused on the **B
 
 The objective was to determine if the API allows deleting a user without a valid JSON Web Token (JWT). We tested two scenarios using Postman after intercepting a legitimate request with ZAP.
 
-### Scenario 1: With a Valid JWT Token
+
 ```http
 DELETE /api/Users/27 HTTP/1.1
 Host: localhost:3000
